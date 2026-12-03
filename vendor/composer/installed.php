@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'psddb/wp-utils' => array(
-            'pretty_version' => '2.0.7',
-            'version' => '2.0.7.0',
-            'reference' => 'c7cf4aa20afef58709fae12a3f6447efd92a9bc8',
+            'pretty_version' => '2.0.8',
+            'version' => '2.0.8.0',
+            'reference' => 'afd57d63863fbde3bb01d4f7d7e6ddaa0615ea83',
             'type' => 'library',
             'install_path' => __DIR__ . '/../psddb/wp-utils',
             'aliases' => array(),

@@ -7,7 +7,7 @@
  * Description: Supercharge your Gutenberg layouts with Bootstrap Grid (and other goodies).
  * Author: PS & Co
  * Author URI: https://psandco.ca
- * Version: 2.2.24-compat
+ * Version: 2.2.25-compat
  * Requires at least: 6.0
  * Tested up to: 6.8
  * Requires PHP: 8.1
