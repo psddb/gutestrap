@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "psddb/wp-utils",
-            "version": "2.0.7",
+            "version": "2.0.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psddb/wp-utils.git",
-                "reference": "c7cf4aa20afef58709fae12a3f6447efd92a9bc8"
+                "reference": "afd57d63863fbde3bb01d4f7d7e6ddaa0615ea83"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psddb/wp-utils/zipball/c7cf4aa20afef58709fae12a3f6447efd92a9bc8",
-                "reference": "c7cf4aa20afef58709fae12a3f6447efd92a9bc8",
+                "url": "https://api.github.com/repos/psddb/wp-utils/zipball/afd57d63863fbde3bb01d4f7d7e6ddaa0615ea83",
+                "reference": "afd57d63863fbde3bb01d4f7d7e6ddaa0615ea83",
                 "shasum": ""
             },
             "require": {
@@ -60,7 +60,7 @@
                 "issues": "https://github.com/psddb/wp-utils/issues",
                 "source": "https://github.com/psddb/wp-utils"
             },
-            "time": "2026-10-09T17:36:36+00:00"
+            "time": "2026-10-14T17:12:14+00:00"
         },
         {
             "name": "scssphp/scssphp",
