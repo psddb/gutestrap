@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.2.25
+
+- Update wp utils
+
 ## v2.2.24
 
 - Repo transferred to PS&Co

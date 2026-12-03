@@ -1,7 +1,7 @@
 {
 	"name": "gutestrap",
 	"displayName": "GuteStrap",
-	"version": "2.2.24",
+	"version": "2.2.25",
 	"private": true,
 	"author": "PS & Co",
 	"description": "Supercharge your Gutenberg layouts with Bootstrap Grid.",
